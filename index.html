@@ -13,6 +13,7 @@
             align-items: center;
             height: 100vh;
             margin: 0;
+            padding: 0;
         }
         .container {
             background-color: white;
@@ -20,12 +21,15 @@
             border-radius: 15px;
             box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
             text-align: center;
-            width: 90%;
+            width: 100%;
             max-width: 400px;
+            box-sizing: border-box;
         }
         h1 {
             color: #ff4d94;
             margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+            line-height: 1.2;
         }
         input[type="text"] {
             width: 100%;
@@ -35,7 +39,8 @@
             border-radius: 8px;
             font-size: 1rem;
             outline: none;
-            transition: border-color 0.3s;
+            box-sizing: border-box;
+            text-align: center;
         }
         input[type="text"]:focus {
             border-color: #ff4d94;
@@ -49,6 +54,8 @@
             font-size: 1rem;
             cursor: pointer;
             transition: background-color 0.3s;
+            display: block;
+            margin: 0 auto;
         }
         button:hover {
             background-color: #e6397f;
@@ -56,6 +63,7 @@
         .loading {
             display: none;
             margin-top: 1rem;
+            height: 30px;
         }
         .loading::after {
             content: '';
@@ -66,6 +74,7 @@
             border-radius: 50%;
             animation: spin 1s linear infinite;
             display: inline-block;
+            vertical-align: middle;
         }
         @keyframes spin {
             0% { transform: rotate(0deg); }
@@ -93,6 +102,7 @@
             text-align: left;
             max-height: 80vh;
             overflow-y: auto;
+            box-sizing: border-box;
         }
         .popup-content p {
             color: #333;
